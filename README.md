@@ -1144,3 +1144,6 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 * [**IzzyOnDroid F-Droid Repository**](https://apt.izzysoft.de/fdroid/) / [**IzzyOnDroid Website**](https://izzyondroid.org/)
 * [**List of free and open-source Android applications**](https://en.wikipedia.org/wiki/List_of_free_and_open-source_Android_applications)
 * [**OpenApk**](https://github.com/mobilenetworkltd/openapk)
+
+## Contributing
+Contributions are welcome! Please open an issue first for significant changes.
